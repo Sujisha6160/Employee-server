@@ -1,0 +1,36 @@
+{
+  "all-employees": [
+    {
+      "id": "0ee0",
+      "name": "Sujisha Sureshbabu",
+      "jobTitle": "Web Developer",
+      "department": "IT",
+      "location": "Kochi",
+      "email": "sujishats8454@gmail.com"
+    },
+    {
+      "id": "8d7a",
+      "name": "Abhijith",
+      "jobTitle": "Tester",
+      "department": "IT",
+      "location": "Thrissur",
+      "email": "abhijithkb12354@gmail.com"
+    },
+    {
+      "id": "a662",
+      "name": "Alna",
+      "jobTitle": "Web Developer",
+      "department": "IT",
+      "location": "Kochi",
+      "email": "alnaaji142004@gmail.com"
+    },
+    {
+      "id": "eb00",
+      "name": "Meenu",
+      "jobTitle": "Web Developer",
+      "department": "IT",
+      "location": "Thrissur",
+      "email": "meenumohandas2004@gmail.com"
+    }
+  ]
+}
